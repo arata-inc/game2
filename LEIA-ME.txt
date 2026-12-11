@@ -1,0 +1,14 @@
+ARENA DAS LENDAS - PROJETO ANDROID
+
+Esta pasta contém o projeto Android e o jogo HTML5 recriado para tela sensível ao toque.
+
+GERAR O APK:
+1. Instale o Android Studio num computador.
+2. Extraia o ZIP.
+3. No Android Studio, escolha Open e selecione a pasta ArenaDasLendas_Android_Compartilhar.
+4. Aguarde a sincronização do Gradle e a instalação dos componentes solicitados.
+5. Selecione Build > Build Bundle(s) / APK(s) > Build APK(s).
+6. O APK de depuração será criado em app/build/outputs/apk/debug/app-debug.apk.
+
+A primeira compilação pode exigir internet para baixar ferramentas Android.
+Esta é uma recriação inicial, não uma conversão do executável Windows original.
